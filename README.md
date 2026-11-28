@@ -16,4 +16,4 @@ A responsive landing page built for Prodesk-IT.
 
 ## Preview
 
-Live Server Link -> https://sprint-04-weld.vercel.app/
+Live Server Link -> https://sprint-05-kd2qhwbj9-nexus-bf72.vercel.app/

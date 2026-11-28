@@ -4,10 +4,12 @@ AI tools were used during development for guidance, debugging, and design sugges
 
 ## Prompts Used
 
-### 1. AI integeration
+### 1. Task
 
-"How to use ai in our project"
+"Basic layout idea and some previews of the final project"
 
-### 2. Key handling
+### 2. Error in deployment
 
-"How to handle api keys and risk involved"
+"sh: line 1: /vercel/path0/node_modules/.bin/vite: Permission denied
+
+Error: [BUILD_UTILS_SPAWN_126] Command "npm run build" exited with 126"
